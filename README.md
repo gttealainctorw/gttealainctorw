@@ -1,67 +1,29 @@
-<div align="center">
-  <img width="100" src="https://github.com/user-attachments/assets/fae54e71-c962-4868-ad16-f727a0593d00" />
+# Hi, I'm Carlos Alain Martínez Aguilar
 
-  <a href="https://github.com/gttealainctorw">
-    <img src="https://github.com/user-attachments/assets/77f249fa-d3bf-4ece-aad2-7fe374d1217f" />
-  </a>
+Telecommunications Engineering student at **UNAM** and **AI Research Intern at IIMAS, UNAM**.
+I build embedded systems that run AI where it is hard to fit: on microcontrollers, on FPGAs and inside small robots.
 
-  <br>
+[Portfolio](https://gttealainctorw.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/carlos-alain-mart%C3%ADnez-aguilar-a4052836b/)
 
-  [![GitHub Followers](https://img.shields.io/github/followers/gttealainctorw?label=Follow&style=social)](https://github.com/gttealainctorw)
-  [![GitHub Stars](https://img.shields.io/github/stars/gttealainctorw?style=social)](https://github.com/gttealainctorw)
+## Featured projects
 
-  <p>🌱 Currently immersed in the world of Kali Linux, I am interested in cybersecurity, as well as projects on microcontrollers and cubesats.</p>
-  <p>💻 I am currently studying Telecommunications Engineering and I am a computer technician.</p>
-</div>
+| Project | What it is | Highlights |
+|---|---|---|
+| [ternary-digit-recognizer](https://github.com/gttealainctorw/ternary-digit-recognizer) | Ternary, integer-only neural network that reads handwritten digits on an ESP32-S3 camera board and in VHDL on an FPGA | 98.43 % on MNIST in 17.4 KB · bit-exact in Python, C and VHDL · 11.5 images/s on a Cyclone IV · [live demo](https://gttealainctorw.github.io/ternary-digit-recognizer/) |
+| [FlashNode](https://github.com/gttealainctorw/FlashNode) | Open-source ESP32 flasher in the browser and on Windows | Chip detection and firmware checks · SHA-256-verified images · 1,200+ automated tests · [flashnode.pages.dev](https://flashnode.pages.dev) |
+| [self-balancing-robot-pid](https://github.com/gttealainctorw/self-balancing-robot-pid) | Two-wheeled balancing robot with cascade PID and a 3D digital twin | No wheel encoders · one firmware for Arduino Nano and Nano ESP32 · MATLAB comparison with LQR |
+| [Perpetro-Xiao](https://github.com/gttealainctorw/Perpetro-Xiao) | 3D-printed quadruped with offline voice control | Wake word and commands recognized on-device with ESP-Skainet · [build guide on Hackster](https://www.hackster.io/carlosaalain/perpetro-xiao-an-offline-voice-controlled-robot-dog-2fbb20) |
+| [portfolio](https://github.com/gttealainctorw/portfolio) | Engineering portfolio with the robots in 3D | three.js viewers from the original CAD · live port of the MATLAB controller · English and Spanish |
+| [ML](https://github.com/gttealainctorw/ML_Py_Libro) · [DL](https://github.com/gttealainctorw/DL_Py_Libro) · [LLM](https://github.com/gttealainctorw/LLM_Py_Libro) books | Open books in Spanish, written as Jupyter notebooks | Machine learning (18 chapters) · deep learning (12 chapters) · Transformers from scratch |
 
-<div align="center">
-  <h1>Skills</h1>
+## Now
 
-  <table>
-    <tr>
-      <th>Languages</th>
-      <th>Other Tools</th>
-    </tr>
-    <tr>
-      <td><img src="https://skillicons.dev/icons?i=html,css,js,py,c,cpp,matlab"/></td>
-      <td><img src="https://skillicons.dev/icons?i=vscode,github,git,raspberrypi,latex,arduino"/></td>
-    </tr>
-  </table>
-</div>
+- AI research at IIMAS, UNAM.
+- Electronics and power systems for the Centauri CubeSat team at UNAM (3rd place, Payload category, ENMICE 2025).
+- Robotics and IoT kits for STEM education at EpicGroup Lab.
 
-<br><br>
+## Tools
 
-<div align="center">
-  <h1>Operating Systems</h1>
-  <img src="https://skillicons.dev/icons?i=windows,arch,linux,apple,kali,ubuntu"/>
-</div>
-
-<br><br>
-
-<div align="center">
-  <h3>Snake Eating Contributions in the last year</h3>
-  <img src="https://github.com/user-attachments/assets/767354e9-fe1e-4009-b421-2f49388bfda5" alt="snake contributions"/>
-</div>
-
-<br>
-
-<div align="center">
-  <h3>My Stats & Ultimate Streak</h3>
-  <table>
-    <tr>
-      <td>
-        <img src="https://github-readme-stats.vercel.app/api?username=gttealainctorw&theme=onedark&show_icons=true&hide_border=true&count_private=true" alt="My Stats"/>
-      </td>
-      <td>
-        <img src="https://github-readme-streak-stats.herokuapp.com/?user=gttealainctorw&theme=onedark&hide_border=true" alt="Ultimate Streak"/>
-      </td>
-    </tr>
-  </table>
-
-  <h3>Most Used Languages</h3>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gttealainctorw&theme=onedark&show_icons=true&hide_border=true&layout=compact" alt="Top Languages"/>
-</div>
-
-<br><br>
-<hr>
-<p>Last Edited on: 27/08/2025</p>
+- **Languages:** C, C++, Python, VHDL, TypeScript, MATLAB
+- **Embedded and hardware:** ESP32 (ESP-IDF, Arduino), Intel Quartus and ModelSim, KiCad, Altium, SolidWorks, 3D printing
+- **Machine learning:** NumPy, TensorFlow/Keras, scikit-learn, OpenCV, quantization and integer inference
