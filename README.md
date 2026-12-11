@@ -3,7 +3,7 @@
 Telecommunications Engineering student at **UNAM** and **AI Research Intern at IIMAS, UNAM**.
 I build embedded systems that run AI where it is hard to fit: on microcontrollers, on FPGAs and inside small robots.
 
-[Portfolio](https://gttealainctorw.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/carlos-alain-mart%C3%ADnez-aguilar-a4052836b/)
+[Portfolio](https://gttealainctorw.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/carlos-alain-martinez-aguilar/)
 
 ## Featured projects
 
