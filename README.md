@@ -18,11 +18,11 @@ I build embedded systems that run AI where it is hard to fit: on microcontroller
 
 ### FlashNode in action
 
-<a href="https://youtu.be/oZS0Ac0IGLY"><img src="assets/flashnode-video.jpg" alt="Watch the FlashNode video on YouTube: flash ESP32 boards in your browser, no installs" width="640"></a>
+<a href="https://youtu.be/cXxoLGDhEr8"><img src="assets/flashnode-video.jpg" alt="Watch the FlashNode video on YouTube: flash ESP32 boards in your browser, no installs" width="640"></a>
 
 **FlashNode** — flash, code and test ESP32 boards from the browser. No installs.
 
-[Watch the video](https://youtu.be/oZS0Ac0IGLY) · [Try it](https://flashnode.pages.dev/?ref=github-profile) · [Code](https://github.com/gttealainctorw/FlashNode)
+[Watch the video](https://youtu.be/cXxoLGDhEr8) · [Try it](https://flashnode.pages.dev/?ref=github-profile) · [Code](https://github.com/gttealainctorw/FlashNode)
 
 ## Now
 
