@@ -16,6 +16,14 @@ I build embedded systems that run AI where it is hard to fit: on microcontroller
 | [portfolio](https://github.com/gttealainctorw/portfolio) | Engineering portfolio with the robots in 3D | three.js viewers from the original CAD · live port of the MATLAB controller · English and Spanish |
 | [ML](https://github.com/gttealainctorw/ML_Py_Libro) · [DL](https://github.com/gttealainctorw/DL_Py_Libro) · [LLM](https://github.com/gttealainctorw/LLM_Py_Libro) books | Open books in Spanish, written as Jupyter notebooks | Machine learning (18 chapters) · deep learning (12 chapters) · Transformers from scratch |
 
+### FlashNode in action
+
+<a href="https://youtu.be/oZS0Ac0IGLY"><img src="assets/flashnode-video.jpg" alt="Watch the FlashNode video on YouTube: flash ESP32 boards in your browser, no installs" width="640"></a>
+
+**FlashNode** — flash, code and test ESP32 boards from the browser. No installs.
+
+[Watch the video](https://youtu.be/oZS0Ac0IGLY) · [Try it](https://flashnode.pages.dev/?ref=github-profile) · [Code](https://github.com/gttealainctorw/FlashNode)
+
 ## Now
 
 - AI research at IIMAS, UNAM.
